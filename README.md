@@ -1,5 +1,13 @@
 ## Hi there 👋
 
+### Halo, saya Izumi (Ryu)! 👋
+
+Selamat datang di profil GitHub saya.
+
+- 🌱 Saat ini saya sedang belajar **pemrograman dan teknologi**
+- 💡 Tertarik dengan **pengembangan web & aplikasi**
+- 🍜 Makanan favorit: **Mie Ayam**
+- 📫 TikTok: [@ryukaa68](https://tiktok.com)
 <!--
 **Izumidevv/Izumidevv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
